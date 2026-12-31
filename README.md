@@ -302,46 +302,6 @@ Live Demo • Source Code
 
 </tr>
 </table>
-
----
-
-<table>
-<tr>
-
-<td width="42%">
-
-<img src="./assets/pronounciation.png"/>
-
-</td>
-
-<td width="58%">
-
-### 🎤 Pronunciation Analyzer
-
-An AI-assisted speech evaluation platform that analyzes pronunciation quality and provides detailed feedback to improve spoken communication.
-
-#### ✨ Highlights
-
-- 🎙 Speech Analysis
-- 📊 Performance Metrics
-- 🧠 AI Feedback
-- 📈 Progress Tracking
-- ⚡ Interactive Dashboard
-
-#### 🛠 Tech Stack
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb"/>
-
-<br><br>
-
-Live Demo • Source Code
-
-</td>
-
-</tr>
-</table>
-
----
 <!-- ========================================================= -->
 <!--                   📊 GITHUB ANALYTICS                      -->
 <!-- ========================================================= -->
